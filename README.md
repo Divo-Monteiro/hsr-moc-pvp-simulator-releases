@@ -19,7 +19,3 @@ Because of that, you can run the full simulator directly in your browser with no
 
 - **Web Version (Recommended):** [Play in your browser](https://hsr-endgame-simulator.pages.dev) - runs entirely inside your browser's sandbox (Singleplayer, PvP Draft, Online P2P, Account JSON import, and Vs Neural AI).
 - **Windows Desktop (.exe):** Grab it from the [Releases](../../releases) page if you prefer a local desktop app with offline asset caching.
-
-## Download
-
-Grab the latest Windows installer from the [Releases](../../releases) page.
